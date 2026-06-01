@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OrganikApp.API/OrganikApp.API.csproj" />
+  <Project Path="OrganikApp.Application/OrganikApp.Application.csproj" />
+  <Project Path="OrganikApp.Blockchain/OrganikApp.Blockchain.csproj" />
+  <Project Path="OrganikApp.Domain/OrganikApp.Domain.csproj" />
+  <Project Path="OrganikApp.Infrastructure/OrganikApp.Infrastructure.csproj" />
+</Solution>

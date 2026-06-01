@@ -1,0 +1,41 @@
+## Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+.vscode/
+
+## NuGet
+*.nupkg
+packages/
+project.lock.json
+
+## OS generated
+.DS_Store
+Thumbs.db
+
+## Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+## Logs
+*.log
+
+## User secrets
+secrets.json
+
+## Build outputs
+**/bin/
+**/obj/
+
+## Vite / React
+dist/
+.env
+.env.local
+
+## Rider
+.idea/
